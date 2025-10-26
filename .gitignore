@@ -1,0 +1,9 @@
+# Ignore real environment variables files
+infra/.env
+
+# Ignore Python cache and system files
+*.pyc
+__pycache__/
+.DS_Store
+.vscode/
+.venv/
